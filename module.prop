@@ -1,0 +1,6 @@
+id=hotword_hexagon_privapp
+name=HotwordEnrollment HEXAGON (OK/X Google)
+version=v1.2
+versionCode=3
+author=秋奈
+description=Mounts Android 15-patched WIDEBAND TFL3 HotwordEnrollmentOKGoogleHEXAGON and HotwordEnrollmentXGoogleHEXAGON priv-apps and enables both on boot. Requires xApps; Android 15 only.
